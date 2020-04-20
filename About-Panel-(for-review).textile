@@ -1,0 +1,29 @@
+<h2><b>Take a look at <a href="https://geology.utah.gov/apps/qfaults/index.html" target="_blank"> qFaults' "About Panel"</a> for a good template for the following items)</b>:</h2>
+<b>1) About Application (required):</b>
+<p align="justify">Established in 1951, the Utah Geological Survey’s Utah Core Research Center contains the region’s only publicly available and most complete collection of geologic core and cuttings from Utah.  The facility presently holds core from over 1500 drill holes, totaling about 400,000 feet of material, and cuttings from nearly 5000 drill holes, representing over 57,000,000 feet of subsurface data.  This collection represents about $5 billion worth of investment in Utah’s natural resources.
+            The UCRC’s collection also includes cataloged outcrop samples (mostly from graduate student projects and state geologic mapping efforts), cuttings from water and geothermal wells, sidewall plugs, and numerous other hand samples.
+            The UCRC inventory can be searched using this map or the entire database can be downloaded as a spreadsheet.  If you have any questions regarding the UCRC’s collection or would like to look at any of the samples, please contact Peter Nielsen, UCRC Curator, 801.537.3359, <a href="mailto:peternielsen@utah.gov?Subject=UCRC%20Web%20App" target="_top">peternielsen@utah.gov</a>
+        </p>
+       
+<b>2) Related Information (e.g. links)</b>
+<p align="justify"><strong>Related Information</strong>
+        </p>
+<p><a title="Core Center Catalog" href="http://geology.utah.gov/docs/xls/ucrc_cores.xlsx">UCRC Inventory Database</a> (xlsx)</p>
+<p><a href="http://wp.me/P5HpmR-1mm" target="_blank">Utah Core Research Center</a></p>
+<p><a href="https://oilgas.ogm.utah.gov/oilgasweb/live-data-search/lds-logs/logs-lu.xhtml" target="_blank" rel="noopener noreferrer">Oil &amp; Gas Well Logs</a> (Division of Oil, Gas and Mining)<br>
+        View scanned logs of Utah oil and gas wells.</p>
+<p><a href="https://wp.me/P5HpmR-5V5" target="_blank">Non-Petroleum Well Data</a><br>
+        Contains non-confidential old paper well data for non-petroleum exploration holes drilled in Utah.</p>
+
+<b>3) Database Contents (optional – also can be in own panel)</b><br>
+
+<b>4) Background & Acknowledgments (optional – also can be in own panel)</b>
+
+<b>5) Contacts (required – also can be in own panel)</b>
+
+<b>6) Disclaimer (also can be in own panel)</b>
+
+<b>7) Application Instructions</b>
+<strong>Search Options:</strong> Users can search the UCRC Inventory by entering UWI Number, Well Name, Operator, Producing Formation, Township or Range in the search bar(found in upper-right corner of window). Users can clear all search results by clicking the "X" in the search bar.
+
+<strong>Wells on the Map:</strong> Clicking on a well location will open a pop-up that provides summary information for that particular well. Along the bottom of the pop-up an inventory button will open a table of all related inventory for that well that is housed at the UCRC. A photo button will open a gallery of photographs for the related inventory(not all inventory has photographs).
