@@ -10,12 +10,12 @@ Domains - none existing
 Indexes – none existing
 
 Relationship classes: 
-Well_Records related to Inventory - 
-	Primary key - UWI, Foreign Key - UWI
-	One to many relationship
-Well_Records related to Photographs
-	Primary key - UWI, Foreign Key - UWI
-	One to many relationship
+**Well_Records related to Inventory** - 
+* Primary key - UWI, Foreign Key - UWI
+* One to many relationship
+**Well_Records related to Photographs**
+* Primary key - UWI, Foreign Key - UWI
+* One to many relationship
 
 # 3. Permissions
 The live feature class is editable by anyone with a link (it’s a private feature class)
