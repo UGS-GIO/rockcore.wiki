@@ -1,4 +1,4 @@
-# 1. Database Name:
+# 1. Database Name
 UCRC_Database - hosted in AGOL
 Live feature service for editing: https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/UCRC_Database/FeatureServer
 
