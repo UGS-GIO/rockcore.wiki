@@ -4,8 +4,11 @@ Live feature service for editing: https://services.arcgis.com/ZzrwjTRez6FJiOq4/a
 
 # 2. Schema
 Schema document [here](https://docs.google.com/spreadsheets/d/1-SNK5tsQ-2nUGjrVUBQwL-hIU8lcnnAYCQFdxlcSaKg/edit#gid=0). The fields in the database could be reduced - many of them are not used in the application. 
+
 Domains - none existing
+
 Indexes – none existing
+
 Relationship classes: 
 Well_Records related to Inventory - 
 	Primary key - UWI, Foreign Key - UWI
