@@ -11,7 +11,7 @@ Indexes – none existing
 
 Relationship classes: 
 
-**Well_Records related to Inventory** - 
+**Well_Records related to Inventory**  
 * Primary key - UWI, Foreign Key - UWI
 * One to many relationship
 
