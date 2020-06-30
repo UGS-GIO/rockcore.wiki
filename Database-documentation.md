@@ -20,7 +20,7 @@ Relationship classes:
 * One to many relationship
 
 # 3. Permissions
-The live feature class is editable by anyone its shared with(it’s a private feature class)
+The live feature class is editable by anyone its shared with (it’s a private feature class)
 The feature class view is not editable
 
 # 4. Workflow
