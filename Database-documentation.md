@@ -24,7 +24,7 @@ The live feature class is editable by anyone its shared with (it’s a private f
 The feature class view is not editable
 
 # 4. Workflow
-New data is provided via email spreadsheets (xlsx), mostly from Peter. The data is appended to the live feature service in ArcGIS Pro or ArcGIS Online. When there is a new large data push, this data should be moved into the energy_min SDE eventually - moving the data will require re-coding of all field names in the application.
+New data is provided via email spreadsheets (xlsx), mostly from Peter. The data is appended to the live feature service in ArcGIS Pro or ArcGIS Online. A descriptive workflow can be accessed [here](https://docs.google.com/document/d/1kY1zvlhX77TNxgnPWpkP0G2-9eoDJK7OS9H6TqBqhwU/edit?usp=sharing). When there is a new large data push, this data should be moved into the energy_min SDE eventually - moving the data will require re-coding of all field names in the application.
 
 # 5. Update Schedule
 ? - twice a year on average
