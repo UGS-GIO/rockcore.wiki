@@ -1,4 +1,11 @@
 # 1. Database Name
+
+Access database - maintained by Peter
+"U:\UGSSharedResources\UCRC_Catalog\InventoryV3\RockcoreV3.accdb"
+
+Exports from Access database from Peter
+U:\UGSSharedResources\UCRC_Inventory\Inventory_Export
+
 UCRC_Database - hosted in AGOL
 Live feature service for editing: https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/UCRC_Database/FeatureServer
 
@@ -18,6 +25,22 @@ Relationship classes:
 **Well_Records related to Photographs**
 * Primary key - UWI, Foreign Key - UWI
 * One to many relationship
+
+
+
+The following is from Peter - explaining the different tables he maintains:
+
+Photograph_Tables - Category:
+Core Photographs_05-17-2021 - This is a table with links to the large UCRC Core Photos directory with everything in it.
+UGP2 and DUGWAY Core Photographs 06-23-2021 - This is the new table of core photographs of the core we photographed this year.  These will need to be loaded into the database and the images moved from Core Photo Archives\UGP2 to the web server.  Cheryl is desizing them now.
+
+Web_COre_Photographs - Category:
+Core_Photographs_06-14-2021 - This is the file we have been working on this year.  I think you created this and we have been updating the names, UWI number, depths, etc and matching the corresponding filenames on the server.  You will need to update your web tables from this table.  You will also see that I have the export SQL there that I used to generate the CSV file.  This is a very good SQL View of the photographs table.
+
+UCRC Tables - Category:
+RECORDS  - unique table of samples here at the core center.  ROWID is the unique identifier which I use to update records in this table all the time.  This table has the UWI, Well Name, Lat, Long, Easting, Northing, and other well information.  Not sample type identifiers in this table.  UWI is one to many to INVENTORY_TYPEs or INVENTORY on what you are looking for in the SQL statement.
+INVENTORY_TYPES: table of sample types,  PK is ROWID.  This is primarly UWI and TYPES.  Types can also have different TD, formations, etc.  I generally do a UWI one to many relationship from INVENTORY_TYPES to INVENTORY and a 2nd relationshop of TYPES one to many.
+INVENTORY:  This is the actual inventory of boxes in the core center.
 
 # 3. Permissions
 The live feature class is editable by anyone its shared with (it’s a private feature class)
