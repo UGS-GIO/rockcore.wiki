@@ -3,7 +3,7 @@
 Access database - maintained by Peter
 "U:\UGSSharedResources\UCRC_Catalog\InventoryV3\RockcoreV3.accdb"
 
-Exports from Access database from Peter
+Exports from Access database from Peter (more info below)
 U:\UGSSharedResources\UCRC_Inventory\Inventory_Export
 
 UCRC_Database - hosted in AGOL
