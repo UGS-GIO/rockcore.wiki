@@ -26,7 +26,7 @@ Relationship classes:
 * Primary key - UWI, Foreign Key - UWI
 * One to many relationship
 
-
+Notes about the database from a meeting with Peter on 6/24/21: https://docs.google.com/document/d/19IDQQG3WOZbPdcmGdkN9QMRKTFyigVj0um6nDxIbJZk/edit
 
 The following is from Peter - explaining the different tables he maintains:
 
