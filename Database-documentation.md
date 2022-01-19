@@ -47,7 +47,17 @@ The live feature class is editable by anyone its shared with (it’s a private f
 The feature class view is not editable
 
 # 4. Workflow
-New data is provided via email spreadsheets (xlsx), mostly from Peter. The data is appended to the live feature service in ArcGIS Pro or ArcGIS Online. A descriptive workflow can be accessed [here](https://docs.google.com/document/d/1kY1zvlhX77TNxgnPWpkP0G2-9eoDJK7OS9H6TqBqhwU/edit?usp=sharing). When there is a new large data push, this data should be moved into the energy_min SDE eventually - moving the data will require re-coding of all field names in the application. The Northing/Easting data is in WKID 4269
+
+There are two ways of adding data to rockcore - the most common method is appending new data to the live feature service. The workflow below describes that process:
+Workflow for appending data to live feature: New data is provided via email spreadsheets (xlsx), mostly from Peter. The data is appended to the live feature service in ArcGIS Pro or ArcGIS Online. A descriptive workflow can be accessed [here](https://docs.google.com/document/d/1kY1zvlhX77TNxgnPWpkP0G2-9eoDJK7OS9H6TqBqhwU/edit?usp=sharing). 
+
+Workflow for overwriting entire database:
+First, download the current version of the app from AGOL. First, QA/QC the new data, then project it the same projection as the web app (). To ensure schema is exactly the same, truncate all downloaded tables and append the new data to the truncated tables . Create relationship classes. Run scripts for core_types and photographs provided in the workflow document attached to this wiki.
+
+
+This data should be moved into the energy_min SDE eventually - moving the data will require re-coding of all field names in the application. 
+
+The Northing/Easting data in the Access database(or spreadsheets from energy/min dept) is in WKID 4269
 
 # 5. Update Schedule
 ? - twice a year on average
