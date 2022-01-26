@@ -40,7 +40,7 @@ Photograph_Tables - Category:
 Core Photographs_05-17-2021 - This is a table with links to the large UCRC Core Photos directory with everything in it.
 UGP2 and DUGWAY Core Photographs 06-23-2021 - This is the new table of core photographs of the core we photographed this year.  These will need to be loaded into the database and the images moved from Core Photo Archives\UGP2 to the web server.  Cheryl is desizing them now.
 
-Web_COre_Photographs - Category:
+Web_Core_Photographs - Category:
 Core_Photographs_06-14-2021 - This is the file we have been working on this year.  I think you created this and we have been updating the names, UWI number, depths, etc and matching the corresponding filenames on the server.  You will need to update your web tables from this table.  You will also see that I have the export SQL there that I used to generate the CSV file.  This is a very good SQL View of the photographs table.
 
 UCRC Tables - Category:
