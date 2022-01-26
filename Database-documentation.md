@@ -35,7 +35,7 @@ Downloads: Downloadable inventory: \\168.180.168.181\geology\html\docs\xls  This
 
 Database notes - meeting with Peter on 6/24/21: https://docs.google.com/document/d/19IDQQG3WOZbPdcmGdkN9QMRKTFyigVj0um6nDxIbJZk/edit
 
-The following is from Peter - explaining the different tables he maintains:
+Access database tables for web application:
 
 Photograph_Tables - Category:
 Core Photographs_05-17-2021 - This is a table with links to the large UCRC Core Photos directory with everything in it.
