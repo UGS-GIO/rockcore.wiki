@@ -30,6 +30,9 @@ Relationship IDs: The relationship ID indicates the order the relationships were
 
 REST endpoint schema: https://lucid.app/lucidchart/2a9c3d55-6e92-409b-9567-151543568a2a/edit?invitationId=inv_961e91a8-8320-4127-8ff3-2a26549c3b8d
 
+Downloads: Downloadable inventory: \\168.180.168.181\geology\html\docs\xls  This dataset needs to be updated EACH time the rockcore app is updated. This download has a very specific format
+
+
 Database notes - meeting with Peter on 6/24/21: https://docs.google.com/document/d/19IDQQG3WOZbPdcmGdkN9QMRKTFyigVj0um6nDxIbJZk/edit
 
 The following is from Peter - explaining the different tables he maintains:
