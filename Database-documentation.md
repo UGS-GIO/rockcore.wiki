@@ -1,9 +1,9 @@
 # 1. Database Name
 
-Access database - maintained by Peter
+Access database - 
 "U:\UGSSharedResources\UCRC_Catalog\InventoryV3\RockcoreV3.accdb"
 
-Exports from Access database from Peter (more info below)
+Exports from Access database  (more info below)
 U:\UGSSharedResources\UCRC_Inventory\Inventory_Export
 
 UCRC_Database - hosted in AGOL
@@ -30,8 +30,7 @@ Relationship IDs: The relationship ID indicates the order the relationships were
 
 REST endpoint schema: https://lucid.app/lucidchart/2a9c3d55-6e92-409b-9567-151543568a2a/edit?invitationId=inv_961e91a8-8320-4127-8ff3-2a26549c3b8d
 
-Downloads: Downloadable inventory: \\168.180.168.181\geology\html\docs\xls  This dataset needs to be updated EACH time the rockcore app is updated. This download has a very specific format
-
+Downloads: Downloadable inventory: \\168.180.168.181\geology\html\docs\xls  Update each time application is updated. Schema differs from web app
 
 Database notes - meeting with Peter on 6/24/21: https://docs.google.com/document/d/19IDQQG3WOZbPdcmGdkN9QMRKTFyigVj0um6nDxIbJZk/edit
 
