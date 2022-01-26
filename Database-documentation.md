@@ -28,7 +28,7 @@ Relationship classes:
 
 Relationship IDs: The relationship ID indicates the order the relationships were built in the geodatabase. Relationship ID 0 means this relationship was the first one built within the geodatabase, relationship ID 1 indicates it was built second (i.e. run as the second geoprocessing task). When rebuilding relationships, they must be built in the same exact order in the geodatabase EACH TIME
 
-Service REST schema: https://lucid.app/lucidchart/2a9c3d55-6e92-409b-9567-151543568a2a/edit?invitationId=inv_961e91a8-8320-4127-8ff3-2a26549c3b8d
+REST endpoint schema: https://lucid.app/lucidchart/2a9c3d55-6e92-409b-9567-151543568a2a/edit?invitationId=inv_961e91a8-8320-4127-8ff3-2a26549c3b8d
 
 Database notes - meeting with Peter on 6/24/21: https://docs.google.com/document/d/19IDQQG3WOZbPdcmGdkN9QMRKTFyigVj0um6nDxIbJZk/edit
 
