@@ -10,3 +10,7 @@ projection information: WGS 84 - wkid 4326
 Rockcore photos are stored at: 
 
 https://ugspub.nr.utah.gov/publications/core_photos/
+
+Downloadable spreadsheet stored at:  \\168.180.168.181\geology\html\docs\xls
+
+REST endpoint schema: https://lucid.app/lucidchart/2a9c3d55-6e92-409b-9567-151543568a2a/edit?invitationId=inv_961e91a8-8320-4127-8ff3-2a26549c3b8d
