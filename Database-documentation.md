@@ -16,6 +16,12 @@ Domains - none existing
 
 Indexes – none existing
 
+Photographs table - when adding new photographs to the photographs table do the following:
+If adding multiple photographs, append then run python script that changes well_records to yes/no for photographs field
+If adding one set of photographs, append then manually change photographs field (in well_records) to yes
+In the photographs table, the file URL for the photographs is built using the filename field, the top_depth/bottom_depth, the path field. I don't believe the fileurl field is used. However, to check your photographs location (i.e. make sure the photos will show in app), use the file url field and replace the 'W:/' with 'file://ugspub.nr.utah.gov/core_photos/'. Common syntax errors found in the photographs table include spaces in the folder name when the actual folder has underscores and underscores between the depths in the file name field when the photos actually have dashes. 
+
+
 Relationship classes: 
 
 **Well_Records related to Inventory**  Relationship ID 0
@@ -34,7 +40,7 @@ Downloads: Downloadable inventory: \\168.180.168.181\geology\html\docs\xls  Upda
 
 Database notes - meeting with Peter on 6/24/21: https://docs.google.com/document/d/19IDQQG3WOZbPdcmGdkN9QMRKTFyigVj0um6nDxIbJZk/edit
 
-Access database tables for web application:
+Access database tables for web application (these were used with Peter N and are probably not going to be used anymore):
 
 Photograph_Tables - Category:
 Core Photographs_05-17-2021 - This is a table with links to the large UCRC Core Photos directory with everything in it.
@@ -58,10 +64,10 @@ There are two ways of adding data to rockcore - the most common method is append
 Workflow for appending data to live feature: New data is provided via email spreadsheets (xlsx), mostly from Peter. The data is appended to the live feature service in ArcGIS Pro or ArcGIS Online. A descriptive workflow can be accessed [here](https://docs.google.com/document/d/1kY1zvlhX77TNxgnPWpkP0G2-9eoDJK7OS9H6TqBqhwU/edit?usp=sharing). 
 
 Workflow for overwriting entire database:
-_**First, download the current version of the app from AGOL**_. QA/QC the new data, then project it the same projection as the web app (). To ensure schema is exactly the same, truncate all downloaded tables and append the new data to the truncated tables . Create relationship classes (Inventory first, photographs second). Run scripts for core_types and photographs provided in the workflow document attached to this wiki.
+_**First, download the current version of the app from AGOL**_. QA/QC the new data, then project it the same projection as the web app (). To ensure schema is exactly the same, truncate all downloaded tables and append the new data to the truncated tables . Create relationship classes (Inventory first, photographs second). Run scripts for core_types and photographs provided in the workflow document attached to this wiki (above).
 
 
-This data should be moved into the energy_min SDE eventually - moving the data will require re-coding of all field names in the application. 
+This data should be moved into the energy_min SDE eventually - moving the data will require re-coding of all field names in the application to lowercase. 
 
 The Northing/Easting data in the Access database(or spreadsheets from energy/min dept) is in WKID 4269
 
