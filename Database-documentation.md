@@ -17,9 +17,9 @@ Domains - none existing
 Indexes – none existing
 
 Photographs table - when adding new photographs to the photographs table do the following:
-If adding multiple photographs, append then run python script that changes well_records to yes/no for photographs field
-If adding one set of photographs, append then manually change photographs field (in well_records) to yes
-In the photographs table, the file URL for the photographs is built using the filename field, the top_depth/bottom_depth, the path field. I don't believe the fileurl field is used. However, to check your photographs location (i.e. make sure the photos will show in app), use the file url field and replace the 'W:/' with 'file://ugspub.nr.utah.gov/core_photos/'. Common syntax errors found in the photographs table include spaces in the folder name when the actual folder has underscores and underscores between the depths in the file name field when the photos actually have dashes. 
+* If adding multiple photographs, append then run python script that changes well_records to yes/no for photographs field
+* If adding one set of photographs, append then manually change photographs field (in well_records) to yes
+* In the photographs table, the file URL for the photographs is built using the filename field, the top_depth/bottom_depth, the path field. I don't believe the fileurl field is used. However, to check your photographs location (i.e. make sure the photos will show in app), use the file url field and replace the 'W:/' with 'file://ugspub.nr.utah.gov/core_photos/'. Common syntax errors found in the photographs table include spaces in the folder name when the actual folder has underscores and underscores between the depths in the file name field when the photos actually have dashes. 
 
 
 Relationship classes: 
